@@ -1,5 +1,5 @@
 (() => {
-const current = "2026.12.23.2";
+const current = "2026.12.23.3";
 const badge = document.createElement('button');
 badge.textContent = 'Version ' + current;
 badge.style.cssText = 'position:fixed;bottom:4px;right:4px;z-index:9999;font:11px sans-serif;padding:4px 7px;background:#fff;color:#0c2149;border:1px solid #aaa;border-radius:5px';
